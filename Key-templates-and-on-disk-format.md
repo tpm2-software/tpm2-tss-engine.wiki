@@ -1,8 +1,8 @@
 # Engine parameters
 - `-inkey`
   - Mapped to `keyId` inside the engine
-  - Parameter is parsable to a hex number with 81 as high-byte: use that key [tpm2-engine yes, tpm2-tss-engine tbd]
-  - Parameter is parsable to a filename and file exists: use that key [tpm2-engine ???, tpm2-tss-engine no]
+  - Parameter is parsable to a hex number with 81 as high-byte: use that key [tpm2-engine ???, tpm2-tss-engine tbd]
+  - Parameter is parsable to a filename and file exists: use that key [tpm2-engine yes, tpm2-tss-engine yes]
 
 # Parent keys
 - A parent key can be specified during creation as a parameter
